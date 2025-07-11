@@ -1,0 +1,1 @@
+> _Note: HUDCore is a required dependency for all HUDs built with it. Make sure it’s installed and up to date before using any HUDCore-compatible HUDs._

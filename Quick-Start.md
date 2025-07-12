@@ -1,4 +1,3 @@
-# **Quick Start**
 This guide walks you through setting up the template project using Unreal Engine 4.27 and the HUDCore framework.
 
 ## **1. Clone the Project**

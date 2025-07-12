@@ -11,7 +11,7 @@ All custom settings must be registered in your mod’s Data Asset (DA).
    * ColorSettings
 * Add a new entry to the appropriate array:
    * Unique ID: A unique string used to reference the setting (e.g., "ShowHealthBar" or "AmmoBarOpacity").
-   * Display Name: The label shown to users in HUDCore’s settings menu.
+   * Display Text: The label shown to users in HUDCore’s settings menu.
    * Default Value: The initial state/value for your setting.
 
 _`Make sure the Unique ID is descriptive and consistent. You'll use this as the key when accessing the setting’s value.`_

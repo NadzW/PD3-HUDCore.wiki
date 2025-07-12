@@ -1,5 +1,3 @@
-# **Using Custom Settings**
-
 This guide explains how to register new settings (toggles, floats, colors, etc.) and use them dynamically in your HUD mod. HUDCore automatically handles load, saving, and updating settings in-game - all you need to do is register and react to them properly.
 
 ## **1. Register Your Settings**

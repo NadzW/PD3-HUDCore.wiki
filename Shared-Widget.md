@@ -15,8 +15,8 @@ None
 
 <img width="771" height="285" alt="Preview of Retainer box being initialized" src="https://github.com/user-attachments/assets/1efb598f-d996-473a-86fb-b3b7b9847d2c" />
 
-* [WBP_***_ObjectiveContainer](./ObjectiveContainerWidget)
-* [WBP_***_PartyWidget](./PartyWidget)
-* [WBP_***_Timer](./TimerWidget)
-* [WBP_***_HeistState](./HeistStateWidget)
-* [WBP_***_Overlay](./OverlayWidget)
+* [WBP_***_ObjectiveContainer](./ObjectiveContainer-Widget)
+* [WBP_***_PartyWidget](./Party-Widget)
+* [WBP_***_Timer](./Timer-Widget)
+* [WBP_***_HeistState](./HeistState-Widget)
+* [WBP_***_Overlay](./Overlay-Widget)

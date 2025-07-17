@@ -5,3 +5,4 @@
     - ### [Main](https://github.com/NadzW/PD3-HUDCore/wiki/Main-Widget)
     - ### [Playing](https://github.com/NadzW/PD3-HUDCore/wiki/Playing-Widget)
     - ### [Shared](https://github.com/NadzW/PD3-HUDCore/wiki/Shared-Widget)
+    - ### [Spectating](https://github.com/NadzW/PD3-HUDCore/wiki/Spectating-Widget)

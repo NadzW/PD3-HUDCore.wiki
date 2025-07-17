@@ -6,10 +6,10 @@ The main widget is a recreation of the base game WBP_SM_ActionPhase widget and a
 
 Parent Class: `SBZActionPhaseBaseWidget`
 
-Defaults: 
+## Defaults: 
 * Widget Local Player Status [REQUIRED] - User widget of type `PD3HUDPlayerStatusWidget` or a child of
 
-Recommended User widgets to include:
+## Recommended User widgets to include:
 * RetainerBox_NeededForGlitchEfffect - A retainer box that wraps around the contents of the widget so that they are affected by Techies glitch effect. _`Needs to be initialized in the event graph`_
 
 <img width="771" height="285" alt="Preview of Retainer box being initialized" src="https://github.com/user-attachments/assets/1efb598f-d996-473a-86fb-b3b7b9847d2c" />

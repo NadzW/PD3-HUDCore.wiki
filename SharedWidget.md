@@ -4,7 +4,8 @@ The shared widget is a recreation of the base game WBP_UI_SharedHUD widget.
 
 <img width="853" height="323" alt="opdOWNGRhJ" src="https://github.com/user-attachments/assets/ce61ee6b-5f2d-418d-8b16-4660afddb97c" />
 
-Parent Class: `SBZWidgetBase`
+## Parent Class
+`SBZWidgetBase`
 
 ## Defaults
 None 

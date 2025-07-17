@@ -4,7 +4,8 @@ The playing widget is a recreation of the base game WBP_UI_Widget_PlayingHUD wid
 
 <img width="853" height="323" alt="Preview of WBP_***_MAIN" src="https://github.com/user-attachments/assets/6f56d190-5e7a-40aa-ae48-ba95eea09386" />
 
-Parent Class: `SBZHUDPlayingWidget`
+## Parent Class
+`SBZHUDPlayingWidget`
 
 ## Defaults
 * Widget Local Player Status [REQUIRED] - User widget of type `PD3HUDPlayerStatusWidget` or a child of

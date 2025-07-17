@@ -1,4 +1,3 @@
-# **HUDCore WIKI**
 ## **The foundation for custom HUDs in PAYDAY 3**
 
 HUDCore is a modular dependency framework for custom HUDs in PAYDAY 3. Whether you're a player customizing your in-game experience or a modder building the next great HUD, HUDCore provides the tools and structure you need.

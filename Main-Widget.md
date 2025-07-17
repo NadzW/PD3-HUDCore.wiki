@@ -20,12 +20,12 @@ The main widget is a recreation of the base game WBP_SM_ActionPhase widget and a
 * Chat Key Mapping Array - _`NOT FIGURED OUT YET / CAN BE EMPTY`_
 
 ## Recommended User widgets to include
-* [WBP_***_Playing](./PlayingWidget) [_`SEE DEFAULTS`_]
-* [WBP_***_Spectating](./SpectatingWidget) [_`SEE DEFAULTS`_]
-* [WBP_***_Chat](./ChatWidget) [_`SEE DEFAULTS`_]
-* [WBP_***_ViewTargets](./ViewTargetsWidget)
-* [WBP_***_ControlsReference](./ControlsReferenceWidget) [_`SEE DEFAULTS`_]
-* [WBP_***_Shared](./SharedWidget) [_`SEE DEFAULTS`_] - _`Needs to be initialized in the event graph`_
+* [WBP_***_Playing](./Playing-Widget) [_`SEE DEFAULTS`_]
+* [WBP_***_Spectating](./Spectating-Widget) [_`SEE DEFAULTS`_]
+* [WBP_***_Chat](./Chat-Widget) [_`SEE DEFAULTS`_]
+* [WBP_***_ViewTargets](./ViewTargets-Widget)
+* [WBP_***_ControlsReference](./ControlsReference-Widget) [_`SEE DEFAULTS`_]
+* [WBP_***_Shared](./Shared-Widget) [_`SEE DEFAULTS`_] - _`Needs to be initialized in the event graph`_
 <img width="990" height="731" alt="dguNdzhjtI" src="https://github.com/user-attachments/assets/1eafcb77-9c93-4241-9cb9-3c32016ea872" />
 <img width="1150" height="242" alt="JRmqWeFTil" src="https://github.com/user-attachments/assets/7f96a5a7-123e-41da-a4d9-653a22cae2fc" />
 

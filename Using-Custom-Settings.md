@@ -29,7 +29,7 @@ Wherever you need to use a setting (e.g., in a HUD widget or blueprint):
 These functions return the value of your setting. You can use them to control visibility, opacity, colors, or any other visual logic.
 
 These functions require two inputs:
-* Category 
+* Config Name
    * Use `GetCategoryNameFromModName` function with the input being your HUDs `UniqueID`
 * Unique Name
    * This would be the `UniqueId` of the setting that you added to the DA.

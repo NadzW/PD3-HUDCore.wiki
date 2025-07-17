@@ -2,7 +2,8 @@
 
 The playing widget is a recreation of the base game WBP_UI_Widget_PlayingHUD widget.
 
-<img width="853" height="323" alt="Preview of WBP_***_MAIN" src="https://github.com/user-attachments/assets/6f56d190-5e7a-40aa-ae48-ba95eea09386" />
+<img width="853" height="323" alt="uP0QxF41kJ" src="https://github.com/user-attachments/assets/54be7222-911f-479a-9c47-d91f3bccdc3d" />
+
 
 ## Parent Class
 `SBZHUDPlayingWidget`

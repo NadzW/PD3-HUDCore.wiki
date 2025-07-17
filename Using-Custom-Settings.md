@@ -49,3 +49,5 @@ Let’s say you want to add a setting called "CrosshairColor" to your HUD mod ca
 1. Add it in the ColorSettings array of you DA_TestHUD with default color = White.
 2. In your crosshair widget, use GetColorSettingValue("CrosshairColor") to set the brush color.
 3. `Get HUDCore` -> Bind to OnSettingChanged, and re-fetch the color setting value when triggered and set the brush color.
+
+<img width="788" height="445" alt="ilJJ3PwsJi" src="https://github.com/user-attachments/assets/f3891754-3ab8-41b8-b859-8d7b0a9ea5f8" />

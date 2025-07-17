@@ -5,7 +5,9 @@ All custom settings must be registered in your mod’s Data Asset (DA).
 
 ### How to Register:
 * Open your custom HUD’s Data Asset located in /Content/Mods/HUDs/Data.
-* Locate the arrays:
+* In the Groups array, add a new element for your settings group. You can make as many groups as you need to organise your settings however you like. 
+   * Give the group a UniqueID and Display Text.
+* In your group element, locate the arrays:
    * ToggleSettings
    * FloatSettings
    * ColorSettings
@@ -35,8 +37,8 @@ These functions require two inputs:
 ## **3: React to Setting Changes**
 To dynamically update your HUD when a setting changes:
 * In your widget or blueprint that uses the setting:
-   * Use `Get All Actors of Class` or `Get Actor of Class` to find the `BP_ModActor_HUDCore`.
-   * From the `BP_ModActor_HUDCore` -> Bind to the `OnSettingChanged` event.
+   * Use `Get HUDCore` to get a reference to HUDCore.
+   * From the `HUDCore` result -> Bind to the `OnSettingChanged` event.
 * In your event callback:
    * Call the appropriate GetSettingValue again (toggle/float/color).
    * Refresh your visuals accordingly.
@@ -46,4 +48,4 @@ Let’s say you want to add a setting called "CrosshairColor" to your HUD mod ca
 
 1. Add it in the ColorSettings array of you DA_TestHUD with default color = White.
 2. In your crosshair widget, use GetColorSettingValue("CrosshairColor") to set the brush color.
-3. `Get All Actors of Class` `BP_ModActor_HUDCore` -> Bind to OnSettingChanged, and re-fetch the color setting value when triggered and set the brush color.
+3. `Get HUDCore` -> Bind to OnSettingChanged, and re-fetch the color setting value when triggered and set the brush color.

@@ -16,12 +16,12 @@ The playing widget is a recreation of the base game WBP_UI_Widget_PlayingHUD wid
 
 <img width="771" height="285" alt="Preview of Retainer box being initialized" src="https://github.com/user-attachments/assets/1efb598f-d996-473a-86fb-b3b7b9847d2c" />
 
-* [WBP_***_ActionNotification](./ActionNotificationWidget)
-* [WBP_***_MaskOnNotification](./MaskOnNotificationWidget)
-* [WBP_***_DefeatTimer](./DefeatTimerWidget)
-* [WBP_***_EscapeCounter](./EscapeCounterWidget)
-* [WBP_***_VoipWidget](./VoipWidgetWidget)
-* [WBP_***_PagerWidget](./PagerWidgetWidget)
-* [WBP_***_DamageIndicatorContainer](./DamageIndicatorContainerWidget)
-* [WBP_***_PlayerStatus](./PlayerStatusWidget) [_`SEE DEFAULTS`_]
-* [WBP_***_HitIndicators](./HitIndicatorsWidget)
+* [WBP_***_ActionNotification](./ActionNotification-Widget)
+* [WBP_***_MaskOnNotification](./MaskOnNotification-Widget)
+* [WBP_***_DefeatTimer](./DefeatTimer-Widget)
+* [WBP_***_EscapeCounter](./EscapeCounter-Widget)
+* [WBP_***_VoipWidget](./VoipWidget-Widget)
+* [WBP_***_PagerWidget](./PagerWidget-Widget)
+* [WBP_***_DamageIndicatorContainer](./DamageIndicatorContainer-Widget)
+* [WBP_***_PlayerStatus](./PlayerStatus-Widget) [_`SEE DEFAULTS`_]
+* [WBP_***_HitIndicators](./HitIndicators-Widget)

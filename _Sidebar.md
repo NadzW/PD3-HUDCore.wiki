@@ -2,4 +2,4 @@
 - # [Using Custom Settings](https://github.com/NadzW/PD3-HUDCore/wiki/Using-Custom-Settings)
 - # [Widgets](https://github.com/NadzW/PD3-HUDCore/wiki/Widgets)
     ## Core
-    - [Main](https://github.com/NadzW/PD3-HUDCore/wiki/MainWidget)
+    - ### [Main](https://github.com/NadzW/PD3-HUDCore/wiki/MainWidget)

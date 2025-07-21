@@ -8,3 +8,4 @@
     - ### [Spectating](https://github.com/NadzW/PD3-HUDCore/wiki/Spectating-Widget)
     ## Local Player
     - ### [PlayerStatus](https://github.com/NadzW/PD3-HUDCore/wiki/PlayerStatus-Widget)
+- # [Troubleshooting](https://github.com/NadzW/PD3-HUDCore/wiki/Troubleshooting)

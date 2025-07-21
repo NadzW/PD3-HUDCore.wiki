@@ -8,7 +8,6 @@ Before troubleshooting, ensure the following:
 # **Common Issues**
 
 ## **Crashing on heist start**
-After packaging your mod, you now crash on heist start.
 
 ### Symptoms:
 * As soon as the heist intro finishes, the game crashes to the UE4 Error report screen

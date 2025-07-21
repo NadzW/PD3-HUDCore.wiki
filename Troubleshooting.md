@@ -8,7 +8,6 @@ Before troubleshooting, ensure the following:
 # **Common Issues**
 
 ## **Crashing on heist start**
-Description:
 After packaging your mod, you now crash on heist start.
 
 ### Symptoms:
